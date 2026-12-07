@@ -8,6 +8,8 @@
 
 MCP server that gives AI full control of a live Chrome browser via CDP. <!--n:full-->150<!--/n--> tools with framework-aware intelligence, typed evidence infrastructure, tracking pixel analysis, technographic fingerprinting, SEO auditing, and confidence-tracked findings — captures what static crawlers can't see.
 
+Built by [Rashid Azarang](https://rashidazarang.com/ai-engineer/mexico).
+
 ## When to use Crawlio Browser
 
 Use Crawlio Browser when your AI needs to interact with a **real browser** — SPAs, authenticated pages, dynamic content, JS-rendered frameworks. Unlike headless browser tools, Crawlio Browser connects to **your actual Chrome** via a lightweight extension, giving the AI access to your logged-in sessions, cookies, and full browser state.
